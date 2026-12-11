@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tidebound | Coastal Field Notes</title>
+  <meta name="description" content="Explore North Pacific coasts, wildlife, and responsible travel planning.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Tidebound home">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span>Tidebound</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">☰</button>
+    <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="wildlife.html">Wildlife</a>
+      <a href="planning.html">Plan a Visit</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch color theme">Dark mode</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1800&q=85" alt="Rocky green coastline meeting the ocean">
+      <div class="hero-overlay">
+        <p class="eyebrow">North Pacific field guide</p>
+        <h1>Where land meets the living sea.</h1>
+        <p>Field-tested notes for exploring tidal shores, coastal forests, and the wildlife that moves between them.</p>
+        <a class="button" href="destinations.html">Explore the coast</a>
+      </div>
+    </section>
+
+    <section class="section intro-grid">
+      <div>
+        <p class="eyebrow">The shoreline is never still</p>
+        <h2>Three places. A thousand transitions.</h2>
+      </div>
+      <p class="lede">Follow the tide line through rainforest coves, salt-marsh estuaries, and exposed sea cliffs. Each habitat reveals a different rhythm of life.</p>
+    </section>
+
+    <section class="section card-grid" aria-label="Featured destinations">
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Turquoise waves washing onto a beach">
+        <div><p class="card-kicker">01 / Rocky coast</p><h3>Olympic Peninsula</h3><p>Wave-cut shelves, sea stacks, and dense temperate rainforest.</p></div>
+      </article>
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80" alt="A mountain lake beneath a forest">
+        <div><p class="card-kicker">02 / Inland sea</p><h3>Puget Sound</h3><p>Island passages where deep water meets forested shorelines.</p></div>
+      </article>
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80" alt="Forest and mountain landscape under cloud">
+        <div><p class="card-kicker">03 / Estuary</p><h3>Salish Sea</h3><p>Migratory flyways and nurseries shaped by freshwater and tide.</p></div>
+      </article>
+    </section>
+
+    <section class="section split-panel">
+      <div class="panel-copy">
+        <p class="eyebrow">Before you go</p>
+        <h2>Read the coast, not just the map.</h2>
+        <ul class="check-list">
+          <li><span>01</span> Check a tide table for your exact beach</li>
+          <li><span>02</span> Give resting animals plenty of distance</li>
+          <li><span>03</span> Stay off fragile dune and intertidal plants</li>
+        </ul>
+        <a class="text-link" href="planning.html">Open the visitor guide <span aria-hidden="true">→</span></a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=1200&q=85" alt="Ocean waves viewed from a rocky shore">
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div>
+        <p class="eyebrow">Coastal knowledge check</p>
+        <h2>How tide-savvy are you?</h2>
+      </div>
+      <div class="quiz" aria-live="polite">
+        <p id="quiz-question">What should you check before walking to an exposed tidepool?</p>
+        <div class="quiz-options">
+          <button type="button" data-answer="wrong">Moon phase only</button>
+          <button type="button" data-answer="correct">The local tide table</button>
+          <button type="button" data-answer="wrong">The wind forecast only</button>
+        </div>
+        <p id="quiz-result"></p>
+        <button id="reset-quiz" class="text-button" type="button">Try another round</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">T</span><span>Tidebound</span></a><p>Notes for thoughtful coastal exploration.</p></div>
+    <div><p class="footer-label">Navigate</p><a href="destinations.html">Destinations</a><a href="wildlife.html">Wildlife</a><a href="planning.html">Plan a Visit</a></div>
+    <div><p class="footer-label">Sources</p><a href="https://www.nps.gov/olym/index.htm" target="_blank" rel="noreferrer">National Park Service</a><a href="https://wdfw.wa.gov/" target="_blank" rel="noreferrer">Washington DFW</a></div>
+    <p class="copyright">© 2026 Tidebound · Student project</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

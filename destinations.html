@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations | Tidebound</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">T</span><span>Tidebound</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">☰</button><nav class="nav" id="primary-nav"><a href="index.html">Home</a><a class="active" href="destinations.html">Destinations</a><a href="wildlife.html">Wildlife</a><a href="planning.html">Plan a Visit</a></nav><button class="theme-toggle" type="button">Dark mode</button></header>
+<main>
+<section class="page-heading"><p class="eyebrow">Field guide / 01</p><h1>Three kinds of shore</h1><p>Choose a landscape, then prepare for its scale and pace.</p></section>
+
+<section class="section filter-bar">
+  <label for="destination-search">Search destinations</label>
+  <input id="destination-search" type="search" placeholder="Try “rainforest” or “island”">
+  <div class="filters" aria-label="Filter destinations">
+    <button class="filter active" data-filter="all" type="button">All</button>
+    <button class="filter" data-filter="ocean" type="button">Ocean</button>
+    <button class="filter" data-filter="island" type="button">Island</button>
+  </div>
+</section>
+
+<section class="section destination-list" id="destination-results">
+  <article class="destination" data-category="ocean" data-search="olympic rainforest rocky coast sea stacks tidepool">
+    <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=85" alt="Coastal cliffs and a winding beach">
+    <div><p class="card-kicker">Washington / Ocean</p><h2>Olympic Peninsula</h2><p>Ancient rainforest streams meet a wild Pacific coast. Tide pools appear where basalt shelves flatten the surge.</p><dl><div><dt>Best window</dt><dd>Low tide, 2 hours</dd></div><div><dt>Season</dt><dd>May–September</dd></div></dl></div>
+  </article>
+  <article class="destination" data-category="island" data-search="puget sound island passages ferry forest">
+    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85" alt="Calm lake and island-like mountain scenery">
+    <div><p class="card-kicker">Washington / Island</p><h2>San Juan Islands</h2><p>Forest and meadow islands separate the influence of rivers from the power of the open ocean.</p><dl><div><dt>Best window</dt><dd>Morning crossing</dd></div><div><dt>Season</dt><dd>June–October</dd></div></dl></div>
+  </article>
+  <article class="destination" data-category="ocean island" data-search="salish sea estuary flyway marsh freshwater">
+    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=85" alt="Mountain and forest landscape">
+    <div><p class="card-kicker">B.C. / Estuary</p><h2>Fraser River Delta</h2><p>One of the continent’s busiest migratory crossroads, where freshwater carries nutrients into tidal marsh.</p><dl><div><dt>Best window</dt><dd>Sunrise–10 AM</dd></div><div><dt>Season</dt><dd>September–April</dd></div></dl></div>
+  </article>
+  <p class="empty-state" id="empty-state">No destinations match that search.</p>
+</section>
+
+<section class="section comparison">
+  <p class="eyebrow">At a glance</p><h2>Destination comparison</h2>
+  <div class="table-wrap"><table><thead><tr><th>Place</th><th>Terrain</th><th>Signature species</th><th>Difficulty</th></tr></thead><tbody><tr><td>Olympic Peninsula</td><td>Rocky, forested</td><td>Anemone, sea star</td><td>Moderate</td></tr><tr><td>San Juan Islands</td><td>Island passage</td><td>Harbor seal, orca</td><td>Easy–moderate</td></tr><tr><td>Fraser River Delta</td><td>Estuary, marsh</td><td>Snow goose, salmon</td><td>Easy</td></tr></tbody></table></div>
+</section>
+</main>
+<footer class="footer"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">T</span><span>Tidebound</span></a><p>Notes for thoughtful coastal exploration.</p></div><div><p class="footer-label">Navigate</p><a href="index.html">Home</a><a href="wildlife.html">Wildlife</a><a href="planning.html">Plan a Visit</a></div><div><p class="footer-label">Sources</p><a href="https://parks.canada.ca/pn-np/bc/gulf" target="_blank" rel="noreferrer">Parks Canada</a><a href="https://www.nps.gov/olym/index.htm" target="_blank" rel="noreferrer">National Park Service</a></div><p class="copyright">© 2026 Tidebound · Student project</p></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="script.js"></script>
+</body>
+</html>
